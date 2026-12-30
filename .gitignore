@@ -1,0 +1,36 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+### Modules ###
+node_modules
+.DS_Store
+server/.DS_Store
+server/src/.DS_Store
+server/src/main/.DS_Store
+server/src/main/java/.DS_Store
+server/src/main/java/com/.DS_Store
+server/src/main/java/com/giftshop/.DS_Store
+server/src/main/resources/.DS_Store
+.DS_Store
